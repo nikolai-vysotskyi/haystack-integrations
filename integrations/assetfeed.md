@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: CC0-1.0
 layout: integration
 name: AssetFeed
-description: Use AssetFeed embedding and OCR models in Haystack through its OpenAI-compatible API, plus REST access to reranking, AI text detection and finance post classification
+description: Use AssetFeed embedding and OCR models in Haystack via its OpenAI-compatible API, plus reranking, AI text detection and finance post classification over REST
 authors:
     - name: AssetFeed
       socials:
@@ -207,4 +207,4 @@ print(response.json())
 
 ### MCP
 
-AssetFeed also runs a remote MCP server for market data at `https://api.assetfeed.com/mcp` and one for the AI detector at `https://api.assetfeed.com/mcp/ai-detection`. See [assetfeed.com/mcp](https://assetfeed.com/mcp) and [assetfeed.com/ai-content-detector/mcp](https://assetfeed.com/ai-content-detector/mcp).
+AssetFeed also runs a remote MCP server at `https://api.assetfeed.com/mcp` with market data and the AI detector, and a detector-only endpoint at `https://api.assetfeed.com/mcp/ai-detection`. See [assetfeed.com/mcp](https://assetfeed.com/mcp) and [assetfeed.com/ai-content-detector/mcp](https://assetfeed.com/ai-content-detector/mcp).
